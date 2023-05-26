@@ -1,49 +1,35 @@
-- api: 
-  - Responsible for creating an instance of axios and methods with appropriate headers.
+- **api**: Responsible for creating an instance of Axios and implementing methods with appropriate headers for handling API requests and communication.
 
-- assets: 
-  - Contains various assets used in the project.
+- **assets**: Stores various assets such as images, fonts, and other resources used throughout the project for styling and content.
 
-- auth: 
-  - Handles all authentication-related functionalities such as login, logout, registration, authentication context, and authentication hooks.
+- **auth**: Handles authentication-related functionalities, including login, logout, registration, and manages the authentication context and hooks for user authentication.
 
-- components:
-  - form: Contains components related to forms.
-  - ui: Contains components related to user interface, used in multiple places in the application.
-  - layout: Contains application layouts for both protected and not protected routes.
+- **components/form**: Contains reusable components related to forms, such as input fields, validation logic, and form submission handling.
 
-- pages: 
-  - Contains components for logged-in user pages (protected routes).
+- **components/ui**: Holds reusable components related to the user interface, including buttons, modals, notifications, and other UI elements used across the application.
 
-- router: 
-  - Handles routing for the entire application.
+- **components/layout**: Defines the layout components for both protected and non-protected routes in the application, including navigation, headers, footers, and other structural elements.
 
-- routes: 
-  - Contains all the URLs used in the application.
+- **pages**: Contains components for specific pages of the application that are rendered for logged-in users, providing functionality and content specific to those pages.
 
-- rquery: 
-  - Provides React Query provider, client, and hooks to avoid code duplication when using React Query.
+- **router**: Handles the routing mechanism of the application, determining which components to render based on the current URL.
 
-- snackbar: 
-  - Provides the provider and hooks for Notistack Snackbar.
+- **routes**: Contains a collection of all URLs used in the application, defining the mapping between URLs and the corresponding components.
 
-- stock: 
-  - Handles everything related to "stock," including API queries and stock chart component.
+- **rquery**: Provides a React Query provider, client, and hooks for managing API data fetching, caching, and state management in a centralized manner.
 
-- theme: 
-  - Configures the theme for the application, provides the theme provider, and includes custom styles.
+- **snackbar**: Provides a provider and hooks for managing and displaying notifications using the Notistack library.
 
-- user: 
-  - Handles everything related to "user," including API queries and user context.
+- **stock**: Handles everything related to "stock," including API queries, data retrieval, and rendering stock-related components such as charts.
 
-- utils: 
-  - Contains utility functions and custom hooks for the application.
+- **theme**: Manages the configuration of the application's theme, including the definition of colors, typography, and other styling options.
 
-- wallet: 
-  - Handles everything related to "wallet," including API queries.
+- **user**: Handles everything related to "user," including API queries, authentication status, and user-specific context and data management.
 
-- App.tsx: 
-  - The main component of the entire application.
+- **utils**: Contains utility functions and custom hooks used throughout the application for common tasks, such as data manipulation, date formatting, and other helper functions.
 
-- providers.tsx: 
-  - Usage of providers for the entire application.
+- **wallet**: Handles everything related to "wallet," including API queries, transaction management, and balance tracking.
+
+- **App.tsx**: The main component of the entire application, responsible for rendering the appropriate components based on the current route and handling global application state.
+
+- **providers.tsx**: Defines and configures the provider components used for managing global state, such as authentication, data fetching, and theme settings.
