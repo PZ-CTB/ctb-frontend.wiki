@@ -21,6 +21,7 @@ NPM (Node Package Manager) is required to install and manage the project's depen
 - Linux: The method to install Node.js and NPM may vary depending on your Linux distribution. One common approach is to use the package manager for your distribution. For example, on Ubuntu, you can use the following commands:
 
 `'sudo apt update'`
+
 `'sudo apt install nodejs npm'`
 
 
