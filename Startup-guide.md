@@ -8,20 +8,20 @@ To download the project, you can either go to the official GitHub repository at 
 
 git clone https://github.com/PZ-CTB/ctb-frontend.git
 
-Installing NPM
+## Installing NPM
 NPM (Node Package Manager) is required to install and manage the project's dependencies. To install NPM, follow the instructions for your specific operating system:
 
-Windows: Visit the official Node.js website at https://nodejs.org/ and download the installer. Run the installer and follow the prompts to install Node.js, which includes NPM.
-MacOS: There are multiple ways to install Node.js and NPM on MacOS. One popular option is to use Homebrew. Open a terminal and run the following commands:
-bash
-Copy code
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-brew install node
-Linux: The method to install Node.js and NPM may vary depending on your Linux distribution. One common approach is to use the package manager for your distribution. For example, on Ubuntu, you can use the following commands:
-bash
-Copy code
-sudo apt update
-sudo apt install nodejs npm
+-Windows: Visit the official Node.js website at https://nodejs.org/ and download the installer. Run the installer and follow the prompts to install Node.js, which includes NPM.
+-MacOS: There are multiple ways to install Node.js and NPM on MacOS. One popular option is to use Homebrew. Open a terminal and run the following commands:
+
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+
+`brew install node`
+
+-Linux: The method to install Node.js and NPM may vary depending on your Linux distribution. One common approach is to use the package manager for your distribution. For example, on Ubuntu, you can use the following commands:
+
+'sudo apt update'
+'sudo apt install nodejs npm'
 
 
 ## Running the Application
