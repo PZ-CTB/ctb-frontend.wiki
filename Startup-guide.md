@@ -13,8 +13,9 @@ git clone https://github.com/PZ-CTB/ctb-frontend.git
 
 To run the application locally, make sure you have Node.js and npm installed. Then, navigate to the project directory in your terminal and execute the following commands:
 
-npm install
-npm start
+`npm install`
+
+`npm start`
 
 
 The `npm install` command will install all the necessary dependencies for the project.
