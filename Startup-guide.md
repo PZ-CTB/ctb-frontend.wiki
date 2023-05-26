@@ -24,6 +24,6 @@ The `npm start` command will run the application in development mode. To view th
 
 ## Building the Application
 
-- `npm run build`: Builds the application in production mode and outputs the build files to the "build" directory. It correctly bundles React in production mode and optimizes the build for the best performance.
+`npm run build`: Builds the application in production mode and outputs the build files to the "build" directory. It correctly bundles React in production mode and optimizes the build for the best performance.
 
 Feel free to explore and modify the source code to suit your needs!
