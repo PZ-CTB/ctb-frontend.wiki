@@ -1,8 +1,8 @@
 Welcome to the ctb-frontend wiki!
 ## Table of Contents
 
-- [Project Structure](structure)
+- [Project Structure](Project-structure)
 
-- [Routing](routing)
+- [Routing](Routing)
     
-- [Startup Guide](startup_guide)
+- [Startup Guide](Startup_guide)
