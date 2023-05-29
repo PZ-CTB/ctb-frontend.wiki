@@ -5,4 +5,4 @@ Welcome to the ctb-frontend wiki!
 
 - [Routing](Routing)
     
-- [Startup Guide](Startup_guide)
+- [Startup Guide](Startup-guide)
